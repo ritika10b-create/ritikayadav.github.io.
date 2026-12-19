@@ -1,28 +1,431 @@
-# ritikayadav.github.io.
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ritika Yadav | Finance Portfolio</title>
+
+<title>Ritika Yadav | Digital Portfolio</title>
 
 <style>
-•⁠  ⁠{ box-sizing: border-box; margin: 0; padding: 0; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #26364a;
-  line-height: 1.7;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fb;
+    color: #243047;
+    line-height: 1.7;
 }
 
 header {
-  background: #102b4e;
-  color: white;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
+    background: #101f3d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4ad69;
+}
+
+.hero {
+    background: #101f3d;
+    color: white;
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 260px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    color: #d4ad69;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.hero p {
+    color: #dce4f1;
+    max-width: 580px;
+}
+
+.profile {
+    width: 210px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid #d4ad69;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 23px;
+    margin-top: 22px;
+    background: #d4ad69;
+    color: #101f3d;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    color: #101f3d;
+    font-size: 29px;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #d4ad69;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #101f3d;
+    margin-bottom: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e9eef7;
+    color: #101f3d;
+    padding: 7px 14px;
+    margin: 6px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.card a {
+    color: #173a70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #101f3d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #d4ad69;
+    text-decoration: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .profile {
+        width: 180px;
+        height: 210px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RITIKA YADAV</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+    <div class="hero-text">
+        <h1>Ritika Yadav</h1>
+
+        <h3>MBA Student | Finance & Investment Banking</h3>
+
+        <p>
+        Aspiring finance professional with an academic background
+        in Commerce and a growing interest in financial analysis,
+        investment banking and business decision-making.
+        </p>
+
+        <a class="btn"
+           href="documents/Ritika_Yadav_Finance_CV.pdf"
+           target="_blank">
+           View My CV
+        </a>
+
+        <a class="btn"
+           href="YOUR_LINKEDIN_URL"
+           target="_blank">
+           LinkedIn Profile
+        </a>
+    </div>
+
+    <img src="assets/profile.jpg"
+         alt="Ritika Yadav"
+         class="profile">
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+Hello! I am Ritika Yadav, currently pursuing my MBA at
+Lovely Professional University after completing my
+Bachelor of Commerce.
+
+I am interested in Finance and Investment Banking,
+financial analysis, investment decisions and understanding
+how financial strategies support business growth.
+
+I believe in continuous learning, practical exposure
+and developing skills that prepare me for the corporate world.
+</p>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>Master of Business Administration (MBA)</h3>
+<p>Lovely Professional University</p>
+<p>2026 – Present</p>
+<p>Finance & Investment Banking Career Focus</p>
+</div>
+
+<div class="card">
+<h3>Bachelor of Commerce (B.Com)</h3>
+<p>Lovely Professional University</p>
+<p>CGPA: 7.79</p>
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<h2 class="section-title">Experience</h2>
+
+<div class="card">
+<h3>Summer Internship – The Times of India</h3>
+<p>Two-month summer internship experience.</p>
+<p>
+Developed professional exposure, communication skills,
+teamwork and an understanding of workplace practices.
+</p>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">Projects & Achievements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>ALORA – Jewellery Organizer</h3>
+<p>
+Developed a product-based business project involving
+product planning, pricing, promotion and sales.
+</p>
+</div>
+
+<div class="card">
+<h3>Ashus Pipes – Live Project</h3>
+<p>
+Worked on demand forecasting and sales analysis
+to understand business requirements and order planning.
+</p>
+</div>
+
+<div class="card">
+<h3>Sales Achievement</h3>
+<p>
+Received a certificate for maximum product sales
+during weekend sales competitions.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">Professional Skills</h2>
+
+<div class="card">
+
+<span class="tag">Microsoft Excel</span>
+<span class="tag">Financial Analysis</span>
+<span class="tag">Teamwork</span>
+<span class="tag">Communication</span>
+<span class="tag">Adaptability</span>
+<span class="tag">Problem Solving</span>
+<span class="tag">Business Analysis</span>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+<h2 class="section-title">Certificates & Credentials</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Certificate 1</h3>
+<p>Add your certificate name here.</p>
+<a href="certificates/certificate1.pdf"
+target="_blank">View Certificate →</a>
+</div>
+
+<div class="card">
+<h3>Certificate 2</h3>
+<p>Add your certificate name here.</p>
+<a href="certificates/certificate2.pdf"
+target="_blank">View Certificate →</a>
+</div>
+
+<div class="card">
+<h3>Certificate 3</h3>
+<p>Add your certificate name here.</p>
+<a href="certificates/certificate3.pdf"
+target="_blank">View Certificate →</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Connect With Me</h2>
+
+<div class="card">
+
+<p><strong>Name:</strong> Ritika Yadav</p>
+
+<p><strong>Email:</strong> YOUR_EMAIL</p>
+
+<p>
+<strong>LinkedIn:</strong>
+<a href="YOUR_LINKEDIN_URL" target="_blank">
+Visit My LinkedIn Profile
+</a>
+</p>
+
+<a class="btn"
+href="documents/Ritika_Yadav_Finance_CV.pdf"
+target="_blank">
+Download My Resume
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ritika Yadav | Digital Professional Portfolio</p>
+
+<p>Designed with passion for professional growth.</p>
+
+</footer>
+
+</body>
+</html>
